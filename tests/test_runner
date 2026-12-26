@@ -1,0 +1,8 @@
+import unittest
+
+from src.main.java.com.example.hdge.HdgeApplication import HdgeApplication
+
+class TestRunner(unittest.TestCase):
+    def test_application(self):
+        app = HdgeApplication()
+        self.assertTrue(app.isRunning())
